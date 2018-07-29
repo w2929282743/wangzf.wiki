@@ -1,4 +1,4 @@
-# 王振飞笔记
+# 一、王振飞笔记
 ### nginx、uwsgi、django配置实现：
 **Django Nginx+uwsgi 安装配置：** http://www.runoob.com/django/django-nginx-uwsgi.html
 
