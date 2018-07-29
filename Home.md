@@ -6,8 +6,37 @@ http://www.runoob.com/django/django-nginx-uwsgi.html
 ### Django部署 nginx+uwsgi+django（及官方文档链接）：
 https://www.jianshu.com/p/a06409ef4d5a
 
+### Nginx与NFS:
+http://www.cnblogs.com/weihuchao/p/6588920.html
+
 ### Nginx三部分介绍：
 1. nginx简介：http://blog.51cto.com/littledevil/1901385
 2. 编译安装nginx及参数说明:http://blog.51cto.com/littledevil/1901387
 3. nginx配置文件详细说明：http://blog.51cto.com/littledevil/1901390
+4. 推荐书籍：《深入剖析nginx》——高群凯 《精通Ngnx》——Dimitri Aivaliotis
+
+## 二、及时消息通IM：
+###微信IM开元代码链接:
+1. 介绍：http://www.52im.net/thread-684-1-1.html
+2. github代码库：https://github.com/Tencent/mars
+3. 消息队列RabitMQ：https://www.jianshu.com/p/79ca08116d57
+
+## 三、Fiddler专题：
+1. 使用fiddler代理手机转发https请求：https://blog.csdn.net/sb___itfk/article/details/45250771
+2. 推荐书籍《Fiddler调试权威指南》——Eric Lawrence
+
+## 四、自动化测试相关
+### 新浪管理与测试平台：
+1. https://baijiahao.baidu.com/s?id=1575717194591812&wfr=spider&for=pc&isFailFlag=1
+### 自动化测试
+1. 推荐文档：不同的测试工具或者框架都有先关的官方文档，建议直接去看官方文档。
+2. Android自动化测试可以去看《深入理解Android自动化测试》——许奔
+3. adb shell命令，不用记，了解知道使用的时候去查，python脚本。写case的基本代码能力。去了解Android的结构等很有帮助。
+
+## 五、Linux的学习
+1. 推荐书籍：《鸟哥的Linux私房菜基础篇》、《鸟哥的Linux私房菜服务器架设篇》感觉很详细，差不多够用了。
+
+## 六、git使用
+1.git常见的操作指令：https://backlog.com/git-tutorial/cn/stepup/stepup1_3.html
+
 
