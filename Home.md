@@ -19,7 +19,7 @@ http://www.cnblogs.com/weihuchao/p/6588920.html
 http://nginx.org/en/docs/
 
 ## 二、及时消息通信IM：
-###微信IM开元代码链接:
+### 微信IM开元代码链接:
 1. 介绍：http://www.52im.net/thread-684-1-1.html
 2. github代码库：https://github.com/Tencent/mars
 3. 消息队列RabitMQ：https://www.jianshu.com/p/79ca08116d57
