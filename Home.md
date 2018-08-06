@@ -41,6 +41,7 @@ http://nginx.org/en/docs/
 
 ## 六、git使用
 1.git常见的操作指令：https://backlog.com/git-tutorial/cn/stepup/stepup1_3.html
+2.Linux下必须知道的git命令：https://mp.weixin.qq.com/s/k4tU8snvssyKJ2WkvkFrZA
 
 ## 七、dokuwiki的搭建及配置修改：
 1.dokuwiki服务搭建过程：
