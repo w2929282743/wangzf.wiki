@@ -46,6 +46,7 @@ http://nginx.org/en/docs/
 1.dokuwiki服务搭建过程：
    https://blog.csdn.net/hgf_tc/article/details/44457287
    https://blog.csdn.net/nizhegaisidewenrou/article/details/53711408 （简易步骤）
+
 2.doduwiki登录配置修改：https://blog.csdn.net/ping0817/article/details/53692105
 
 
