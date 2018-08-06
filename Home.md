@@ -40,7 +40,7 @@ http://nginx.org/en/docs/
 1. 推荐书籍：《鸟哥的Linux私房菜基础篇》、《鸟哥的Linux私房菜服务器架设篇》感觉很详细，差不多够用了。
 
 ## 六、git使用
-1.git常见的操作指令：https://backlog.com/git-tutorial/cn/stepup/stepup1_3.html
+1.git操作指令详解：https://backlog.com/git-tutorial/cn/stepup/stepup1_3.html
 
 2.Linux下必须知道的git命令：https://mp.weixin.qq.com/s/k4tU8snvssyKJ2WkvkFrZA
 
