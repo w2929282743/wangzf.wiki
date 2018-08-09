@@ -61,6 +61,8 @@ server mysqld restart（其他相关stop、start、status等）
 
 4.主从数据库mysql的配置：http://blog.51cto.com/yifangyou/617708
 
+5.Redis 主从复制、读写分离、高可用（七）：https://blog.csdn.net/qq_19707521/article/details/73740199
+
 
 
 
