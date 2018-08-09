@@ -53,7 +53,9 @@ http://nginx.org/en/docs/
 
 ## 八、数据库
 1.数据库的权限设置及密码修改等： https://www.cnblogs.com/wangs/p/3346767.html
+
 2.授权sql语句：mysql>grant select,delete,update,create,drop on *.* to test@"%" identified by "1234";
+
 3.其他的移除修改可以直接在mysql.user中直接进行数据更改，上面的也可以，就是麻烦一点。当然更改之后想要重新生效需要重启数据库服务。
 server mysqld restart（其他相关stop、start、status等）
 
