@@ -51,4 +51,8 @@ http://nginx.org/en/docs/
 
 2.doduwiki登录配置修改：https://blog.csdn.net/ping0817/article/details/53692105
 
+## 八、数据库
+1.数据库的权限设置及密码修改等： https://www.cnblogs.com/wangs/p/3346767.html
+
+
 
