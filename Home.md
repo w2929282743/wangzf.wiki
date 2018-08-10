@@ -51,18 +51,6 @@ http://nginx.org/en/docs/
 
 2.doduwiki登录配置修改：https://blog.csdn.net/ping0817/article/details/53692105
 
-## 八、数据库
-1.数据库的权限设置及密码修改等： https://www.cnblogs.com/wangs/p/3346767.html
-
-2.授权sql语句：mysql>grant select,delete,update,create,drop on *.* to test@"%" identified by "1234";
-
-3.其他的移除修改可以直接在mysql.user中直接进行数据更改，上面的也可以，就是麻烦一点。当然更改之后想要重新生效需要重启数据库服务。
-server mysqld restart（其他相关stop、start、status等）
-
-4.主从数据库mysql的配置：http://blog.51cto.com/yifangyou/617708
-
-5.Redis 主从复制、读写分离、高可用（七）：https://blog.csdn.net/qq_19707521/article/details/73740199
-
 
 
 
