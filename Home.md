@@ -44,6 +44,10 @@ http://nginx.org/en/docs/
 
 2.Linux下必须知道的git命令：https://mp.weixin.qq.com/s/k4tU8snvssyKJ2WkvkFrZA
 
+3.git grep 搜索常用的命令方法：
+http://gitbook.liuhui998.com/4_8.html （中文）
+https://git-scm.com/docs/git-grep  （英文官网）
+
 ## 七、dokuwiki的搭建及配置修改：
 1.dokuwiki服务搭建过程：
    https://blog.csdn.net/hgf_tc/article/details/44457287
