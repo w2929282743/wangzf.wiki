@@ -56,6 +56,8 @@ https://git-scm.com/docs/git-grep  （英文官网）
 
 2.doduwiki登录配置修改：https://blog.csdn.net/ping0817/article/details/53692105
 
+3.dokuwiki用户指南：https://www.dokuwiki.org/zh:wiki:syntax
+
 
 
 
