@@ -13,7 +13,7 @@ http://www.cnblogs.com/weihuchao/p/6588920.html
 1. nginx简介：http://blog.51cto.com/littledevil/1901385
 2. 编译安装nginx及参数说明:http://blog.51cto.com/littledevil/1901387
 3. nginx配置文件详细说明：http://blog.51cto.com/littledevil/1901390
-4. 推荐书籍：《深入剖析nginx》——高群凯 《精通Ngnx》——Dimitri Aivaliotis
+4. 推荐书籍：《深入剖析nginx》——高群凯 《精通Nginx》——Dimitri Aivaliotis
 
 ### Nginx官方文档：
 http://nginx.org/en/docs/
