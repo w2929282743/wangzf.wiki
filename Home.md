@@ -23,6 +23,7 @@ http://nginx.org/en/docs/
 1. 介绍：http://www.52im.net/thread-684-1-1.html
 2. github代码库：https://github.com/Tencent/mars
 3. 消息队列RabitMQ：https://www.jianshu.com/p/79ca08116d57
+4. socket通信简介：https://blog.csdn.net/xiaoweige207/article/details/6211577
 
 ## 三、Fiddler专题：
 1. 使用fiddler代理手机转发https请求：https://blog.csdn.net/sb___itfk/article/details/45250771
