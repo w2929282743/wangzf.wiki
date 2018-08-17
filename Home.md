@@ -26,6 +26,7 @@ http://nginx.org/en/docs/
 4. socket通信简介：https://blog.csdn.net/xiaoweige207/article/details/6211577
 5. Linux进程间的通讯：https://blog.csdn.net/gatieme/article/details/50908749
 6. 简单理解socket（这个很不错）：https://www.cnblogs.com/dolphinX/p/3460545.html
+7. 给予TCP客户端与服务端socket编程（有简单代码实现）：https://blog.csdn.net/xy_cpp/article/details/78797664
 
 ## 三、Fiddler专题：
 1. 使用fiddler代理手机转发https请求：https://blog.csdn.net/sb___itfk/article/details/45250771
