@@ -27,6 +27,7 @@ http://nginx.org/en/docs/
 6. 简单理解socket（这个很不错）：https://www.cnblogs.com/dolphinX/p/3460545.html
 7. 给予TCP客户端与服务端socket编程（有简单代码实现）：https://blog.csdn.net/xy_cpp/article/details/78797664
 8. IM消息同步与转发：https://yq.aliyun.com/articles/253242
+9. # TCPCopy仿真压力测试：https://www.cnblogs.com/zhengyun_ustc/p/tcpcopy.html
 
 ## 三、Fiddler专题：
 1. 使用fiddler代理手机转发https请求：https://blog.csdn.net/sb___itfk/article/details/45250771
