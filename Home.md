@@ -27,7 +27,8 @@ http://nginx.org/en/docs/
 6. 简单理解socket（这个很不错）：https://www.cnblogs.com/dolphinX/p/3460545.html
 7. 给予TCP客户端与服务端socket编程（有简单代码实现）：https://blog.csdn.net/xy_cpp/article/details/78797664
 8. IM消息同步与转发：https://yq.aliyun.com/articles/253242
-9. # TCPCopy仿真压力测试：https://www.cnblogs.com/zhengyun_ustc/p/tcpcopy.html
+9. IM消息推送及离线存储简略图：https://blog.csdn.net/Mailzyw/article/details/54884693
+ 
 
 ## 三、Fiddler专题：
 1. 使用fiddler代理手机转发https请求：https://blog.csdn.net/sb___itfk/article/details/45250771
@@ -65,6 +66,9 @@ https://git-scm.com/docs/git-grep  （英文官网）
 
 ## 八、TCPCopy - A TCP Stream Replay Tool（兔子分享）：
 * https://github.com/session-replay-tools/tcpcopy
+
+## 九、TCPCopy仿真压力测试：
+* https://www.cnblogs.com/zhengyun_ustc/p/tcpcopy.html
 
 
 
