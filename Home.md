@@ -21,6 +21,7 @@ http://nginx.org/en/docs/
 ## 二、及时消息通信:
 1. 微信IM开元代码链接介绍：http://www.52im.net/thread-684-1-1.html
 2. 微信IMgithub代码库：https://github.com/Tencent/mars
+* Mars学习笔记：https://blog.csdn.net/chwnpp2/article/details/75287738
 3. 消息队列RabitMQ：https://www.jianshu.com/p/79ca08116d57
 4. socket通信简介：https://blog.csdn.net/xiaoweige207/article/details/6211577
 5. Linux进程间的通讯：https://blog.csdn.net/gatieme/article/details/50908749
