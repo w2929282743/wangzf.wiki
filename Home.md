@@ -29,6 +29,7 @@ http://nginx.org/en/docs/
 7. 给予TCP客户端与服务端socket编程（有简单代码实现）：https://blog.csdn.net/xy_cpp/article/details/78797664
 8. IM消息同步与转发：https://yq.aliyun.com/articles/253242
 9. IM消息推送及离线存储简略图：https://blog.csdn.net/Mailzyw/article/details/54884693
+10. 即时通讯技术原理详解：https://juejin.im/entry/59f94f05518825603a37ef30
  
 
 ## 三、Fiddler专题：
