@@ -30,6 +30,7 @@ http://nginx.org/en/docs/
 8. IM消息同步与转发：https://yq.aliyun.com/articles/253242
 9. IM消息推送及离线存储简略图：https://blog.csdn.net/Mailzyw/article/details/54884693
 10. 即时通讯技术原理详解：https://juejin.im/entry/59f94f05518825603a37ef30
+11. HTTP短连接中的Session和Token：http://www.52im.net/thread-1686-1-1.html
  
 
 ## 三、Fiddler专题：
