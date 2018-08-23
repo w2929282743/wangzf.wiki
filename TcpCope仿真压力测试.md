@@ -1,6 +1,5 @@
-<markdown>
 # 采用 TCPCopy 导线上流量测试 TiDB
-## 九、TCPCopy仿真压力测试：
+## TCPCopy仿真压力测试：
 * https://www.cnblogs.com/zhengyun_ustc/p/tcpcopy.html
 ## 详细编译步骤（需要三台机器部署）:
   1. 在 online server(fred36, 10.19.28.246) 上部署 tcpcopy:
@@ -35,6 +34,3 @@
     * `python -m SimpleHTTPServer 8080`
 
   * 访问 fred36:80 的时候会发现 du:8080 端口收到了相同的请求.
-
-
-</markdown>
