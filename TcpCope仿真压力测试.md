@@ -1,9 +1,8 @@
 <markdown>
 # 采用 TCPCopy 导线上流量测试 TiDB
-
-## 搞清楚 tcpcopy 原理图 
-## 找 3 台机器部署
-## 详细编译步骤:
+## 九、TCPCopy仿真压力测试：
+* https://www.cnblogs.com/zhengyun_ustc/p/tcpcopy.html
+## 详细编译步骤（需要三台机器部署）:
   1. 在 online server(fred36, 10.19.28.246) 上部署 tcpcopy:
     * `git clone git://github.com/session-replay-tools/tcpcopy.git`
     * 没有 libpcap.h 的话先安装: `yum install libpcap-devel`
