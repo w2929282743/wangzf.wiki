@@ -34,3 +34,18 @@
     * `python -m SimpleHTTPServer 8080`
 
   * 访问 fred36:80 的时候会发现 du:8080 端口收到了相同的请求.
+
+## PS：
+* 名词定义:
+    * online server: msgdbm(10.9.2.234)
+    * target server: tidb1(10.19.141.208)
+    * assistant server: fred48(10.19.168.219)
+    * 保证三台机器是通的
+* 目的 ： 把 online server:3306 的流量复制一份到 target server:3306
+* 步骤：
+    * target server 执行:
+        * route add -net 10.19.233.0 netmask 255.255.255.0 gw 10.19.168.219
+    * assistant server 执行:
+        * ./intercept -i eth0 -F tcp and src port 3306
+    * online server 执行:
+        * ./tcpcopy -x 3306-10.19.141.208:3306 -s 10.19.168.219 -c 10.19.233.0
