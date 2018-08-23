@@ -70,8 +70,6 @@ https://git-scm.com/docs/git-grep  （英文官网）
 ## 八、TCPCopy - A TCP Stream Replay Tool（兔子分享）：
 * https://github.com/session-replay-tools/tcpcopy
 
-## 九、TCPCopy仿真压力测试：
-* https://www.cnblogs.com/zhengyun_ustc/p/tcpcopy.html
 
 
 
