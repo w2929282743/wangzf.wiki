@@ -70,6 +70,11 @@ https://git-scm.com/docs/git-grep  （英文官网）
 ## 八、TCPCopy - A TCP Stream Replay Tool（兔子分享）：
 * https://github.com/session-replay-tools/tcpcopy
 
+## 九、启动node服务的管理工具：
+* 官网：https://pm2.io/doc/en/runtime/quick-start/?utm_source=pm2&utm_medium=website&utm_campaign=rebranding
+* 新手入门：http://imweb.io/topic/57c8cbb27f226f687b365636
+* 想要让一个服务在关掉服务器连接之后依旧能够保活的常用方法(nohup command &)：http://www.cnblogs.com/baby123/p/6477429.html
+
 
 
 
