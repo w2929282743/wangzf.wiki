@@ -75,7 +75,7 @@ https://git-scm.com/docs/git-grep  （英文官网）
 * 新手入门：http://imweb.io/topic/57c8cbb27f226f687b365636
 * 想要让一个服务在关掉服务器连接之后依旧能够保活的常用方法(nohup command &)：http://www.cnblogs.com/baby123/p/6477429.html
 
-
+## 十、RN(React Native)中文网介绍：https://reactnative.cn/
 
 
 
