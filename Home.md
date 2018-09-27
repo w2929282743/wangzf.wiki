@@ -51,7 +51,9 @@ http://nginx.org/en/docs/
 ## 六、git使用
 1.git操作指令详解：https://backlog.com/git-tutorial/cn/stepup/stepup1_3.html
 
-2.Linux下必须知道的git命令：https://mp.weixin.qq.com/s/k4tU8snvssyKJ2WkvkFrZA
+2(a).Linux下必须知道的git命令：https://mp.weixin.qq.com/s/k4tU8snvssyKJ2WkvkFrZA
+
+2(b).Linux命令：https://wangchujiang.com/linux-command/c/git.html
 
 3.git grep 搜索常用的命令方法：
 http://gitbook.liuhui998.com/4_8.html （中文）
