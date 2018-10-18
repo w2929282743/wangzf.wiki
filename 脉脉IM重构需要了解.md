@@ -23,6 +23,34 @@
 * 这样所有消息的gdid都唯一，保证递增，落盘之前进缓存，以及落盘之后，都有gdid保证消息序列并且有last_did
 * 启用tcpkeepalive的长连接
 
+长连接新增cmd：
+
+新增cmd作用：通过特定cmd_no下发给客户端清本地db重新获取
+
+另外老版本向后兼容，对于不存在的cmd_no，显示更新到新版，或者显示content的title或者不显示，需要通过约定字段控制
+
+？：服务端主动下发unacked的消息，或者补全相应消息
+
+new ver1 TODO：
+
+可靠性优化，已读未读判断：消息ack机制，客户端写库成功以后，给服务器ack，消息是否发生成功、通过补救措施主动下发unacked的msg，还可以为后续已读未读做准备；
+
+sequence_id不连续，服务端尽量一致，确实出现id跳过情况，则客户端存入fake_id，保证客户端数据连续，如果服务端下发消息有之前作为fake_id的条目，则替换fake为normal
+
+future:
+
+长连接、短连接逻辑，以及网络情况变化的互相切换；
+
+重试机制；
+
+badge梳理；
+
+长连接聊天；
+
+pb；
+
+小助手消息梳理
+
 
 # 一、写扩散：
 * 微信后台架构解析——读写扩散技术：https://blog.csdn.net/lyztyycode/article/details/79470638
@@ -38,3 +66,6 @@
 # 三、全局id的处理方式：
 * 细聊分布式ID生成方法：（预计使用方式二）
 https://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&mid=403837240&idx=1&sn=ae9f2bf0cc5b0f68f9a2213485313127&scene=21#wechat_redirect
+
+# 保证IM不丢消息设置：
+* https://blog.csdn.net/wufaliang003/article/details/78638364
