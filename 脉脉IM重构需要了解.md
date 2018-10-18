@@ -34,3 +34,7 @@
 * http://www.01happy.com/python-pika-rabbitmq-summary/
 ### 消息队列详解机器部署：
 * https://blog.csdn.net/anzhsoft/article/details/19563091
+
+# 三、全局id的处理方式：
+* 细聊分布式ID生成方法：（预计使用方式二）
+https://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&mid=403837240&idx=1&sn=ae9f2bf0cc5b0f68f9a2213485313127&scene=21#wechat_redirect
