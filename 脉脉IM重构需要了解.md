@@ -2,3 +2,9 @@
 * 微信后台架构解析——读写扩散技术：https://blog.csdn.net/lyztyycode/article/details/79470638
 # 二、消息队列：
 * 脉脉暂时都是使用的RabbitMQ： 
+### RabbitMQ的应用场景以及基本原理介绍：
+* https://blog.csdn.net/whoamiyang/article/details/54954780
+### Python采用pika使用RabbitMQ：
+* http://www.01happy.com/python-pika-rabbitmq-summary/
+### 消息队列详解机器部署：
+* https://blog.csdn.net/anzhsoft/article/details/19563091
