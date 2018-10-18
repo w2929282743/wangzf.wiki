@@ -69,7 +69,7 @@ pb；
 * https://www.jianshu.com/p/fd50befccfdd
 
 # 三、全局id的处理方式：
-* 细聊分布式ID生成方法：（预计使用方式二）
+* 细聊分布式ID生成方法：（预计使用方式二，【主要思想：使用数据库递增id（可以跳跃来取具体见连接），使用当前时间作为id或再加工（雪花算法）】）
 https://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&mid=403837240&idx=1&sn=ae9f2bf0cc5b0f68f9a2213485313127&scene=21#wechat_redirect
 
 # 四、保证IM不丢消息设置：
@@ -78,7 +78,7 @@ https://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&mid=403837240&idx=1&sn=ae9f2bf
 # 徐俊观点：
 _解决一致性问题的核心点是：_
 
-_采用全局自增ID生成器（确保有序，唯一，但不要求连续【主要思想：使用数据库递增id（可以跳跃来取具体见连接），使用当前时间作为id或再加工（雪花算法）】），为每条dialogue生成一个 gdid  （这里的每条以发送方角度来判定，比如一个100人群组，写扩散导致要写入100条dialogues，但是他们拥有同样的gdid）_
+_采用全局自增ID生成器（确保有序，唯一，但不要求连续），为每条dialogue生成一个 gdid  （这里的每条以发送方角度来判定，比如一个100人群组，写扩散导致要写入100条dialogues，但是他们拥有同样的gdid）_
 
 _服务端确保下发给客户端的每条dialogue，都带有自己的gdid和上一条相邻dialogue的gdid（即last_gdid）_
 
