@@ -70,7 +70,7 @@ https://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&mid=403837240&idx=1&sn=ae9f2bf
 # 四、保证IM不丢消息设置：
 * https://blog.csdn.net/wufaliang003/article/details/78638364
 
-_# 徐俊观点：_
+# 徐俊观点：
 _解决一致性问题的核心点是：_
 
 _采用全局自增ID生成器（确保有序，唯一，但不要求连续），为每条dialogue生成一个 gdid  （这里的每条以发送方角度来判定，比如一个100人群组，写扩散导致要写入100条dialogues，但是他们拥有同样的gdid）_
