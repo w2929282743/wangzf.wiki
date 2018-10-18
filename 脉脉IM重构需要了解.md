@@ -75,6 +75,9 @@ https://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&mid=403837240&idx=1&sn=ae9f2bf
 # 四、保证IM不丢消息设置：
 * https://blog.csdn.net/wufaliang003/article/details/78638364
 
+# 五、IM知识库集合：
+* http://www.52im.net/thread-464-1-1.html
+
 # 徐俊观点：
 _解决一致性问题的核心点是：_
 
