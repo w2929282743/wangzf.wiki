@@ -67,6 +67,8 @@ pb；
 * https://www.ibm.com/developerworks/cn/opensource/os-cn-kafka/index.html
 ### kafka与RocketMQ落盘机制比较：
 * https://www.jianshu.com/p/fd50befccfdd
+### Redis实现消息队列：
+https://juejin.im/entry/5a24e43ff265da432e5bd731
 
 # 三、全局id的处理方式：
 * 细聊分布式ID生成方法：（预计使用方式二，【主要思想：使用数据库递增id（可以跳跃来取具体见连接），使用当前时间作为id或再加工（雪花算法）】）
