@@ -63,6 +63,10 @@ pb；
 * http://www.01happy.com/python-pika-rabbitmq-summary/
 ### 消息队列详解机器部署：
 * https://blog.csdn.net/anzhsoft/article/details/19563091
+### Appach kafka工作原理：
+* https://www.ibm.com/developerworks/cn/opensource/os-cn-kafka/index.html
+### kafka与RocketMQ落盘机制比较：
+* https://www.jianshu.com/p/fd50befccfdd
 
 # 三、全局id的处理方式：
 * 细聊分布式ID生成方法：（预计使用方式二）
