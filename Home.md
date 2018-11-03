@@ -31,11 +31,6 @@ http://nginx.org/en/docs/
 9. IM消息推送及离线存储简略图：https://blog.csdn.net/Mailzyw/article/details/54884693
 10. 即时通讯技术原理详解：https://juejin.im/entry/59f94f05518825603a37ef30
 11. HTTP短连接中的Session和Token：http://www.52im.net/thread-1686-1-1.html
- 
-
-## 三、Fiddler专题：
-1. 使用fiddler代理手机转发https请求：https://blog.csdn.net/sb___itfk/article/details/45250771
-2. 推荐书籍《Fiddler调试权威指南》——Eric Lawrence
 
 ## 四、自动化测试相关
 ### 新浪管理与测试平台：
