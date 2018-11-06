@@ -4,7 +4,8 @@
 http://www.runoob.com/django/django-nginx-uwsgi.html
 
 ### Django部署 nginx+uwsgi+django（及官方文档链接）：
-https://www.jianshu.com/p/a06409ef4d5a
+* https://www.jianshu.com/p/a06409ef4d5a
+* https://docs.djangoproject.com/en/1.11/howto/deployment/wsgi/  (django中提供的文档链接)
 
 ### Nginx与NFS:
 http://www.cnblogs.com/weihuchao/p/6588920.html
