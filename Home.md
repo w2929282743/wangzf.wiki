@@ -3,6 +3,9 @@
 ### Django Nginx+uwsgi 安装配置：
 http://www.runoob.com/django/django-nginx-uwsgi.html
 
+### uwsgi详解
+https://uwsgi-docs.readthedocs.io/en/latest/
+
 ### uwsgi配置：
 http://www.cnblogs.com/zhouej/archive/2012/03/25/2379646.html
 
